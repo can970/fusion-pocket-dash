@@ -2,7 +2,23 @@
 
 A black-and-white telemetry dashboard for Lapis. Built around a 2013 Ford Fusion 1.6L EcoBoost and a Vgate iCar Pro BLE 4.0. The physical light strip shows boost, vacuum, or the active reading at a glance.
 
-![Boost and trip report on the Lapis screen, with simulated data](docs/dashboard-preview.png)
+![Animated Boost + RPM preview, switching between boost and vacuum](docs/boost-demo.gif)
+
+## GUI tour
+
+![Seven native Lapis screens plus the vacuum state, using simulated data](docs/gui-gallery.png)
+
+| Screen | What you get |
+|---|---|
+| [Boost / Vacuum](docs/screens/boost.png) | Relative manifold pressure and RPM. [Vacuum state](docs/screens/vacuum.png). |
+| [Engine Load](docs/screens/load.png) | Calculated load and coolant temperature. |
+| [Spark Advance](docs/screens/spark.png) | Ignition timing in degrees. |
+| [Air / O₂](docs/screens/air-o2.png) | Throttle position and rear oxygen sensor voltage. |
+| [Fuel Trim](docs/screens/fuel-trim.png) | Short- and long-term fuel trims, side by side. |
+| [Temps / Volts](docs/screens/temps-volts.png) | Intake air temperature and control module voltage. |
+| [Trip Report](docs/screens/report.png) | Peak coolant, peak boost, engine-light status, and the prompt to read the summary aloud. |
+
+All previews are rendered at the native 400×240 resolution with simulated readings.
 
 ## Try it without a car
 
